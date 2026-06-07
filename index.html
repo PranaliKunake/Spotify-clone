@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify clone</title>
+    <link rel="Stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!----Navbar---->
+    <nav>
+        <div class="left-half">
+            <div class="logo"><i class="fa-brands fa-spotify"></i></div>
+            <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+            <div class="search-bar">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input type="text" class="input-box" placeholder="What do you want to play?">
+                <div class="browse"><i class="fa-solid fa-folder-open"></i></div>
+            </div>
+        </div>
+        <div class="right-half">
+            <div class="right-half-p1">
+                <p >Premium</p>
+                <p >Support</p>
+                <p >Download</p>
+            </div>
+            <div class="right-half-p2">
+                <div class="nav-text"><i class="fa-regular fa-circle-down"></i> Install App</div>
+                <div class="nav-text">Sign up</div>
+                <button class="login-btn">Log in</button>
+            </div>
+        </div>
+    </nav>
+
+    <!--Main-->
+    <div class="main">
+        <div class="main-left-part">
+            <div class="library">
+                <p>Your Library</p>
+                <div>+
+                    <p>Create</p>
+                </div>
+            </div>
+            <div class="box-container">
+                <div class="box">
+                    <h4>Create your first playlist</h4>
+                    <p>It's easy we'll help you</p>
+                    <button>Create playlist</button>
+                </div>
+                <div class="box">
+                    <h4>Let's find some podcast to follow</h4>
+                    <p>We'll keep you updated on new updates</p>
+                    <button>Browse podcasts</button>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="main-right-part">
+            <div class="music-section">
+                <h2>Trending Songs</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/8d/Bajirao_Mastani_%28album_cover%29.jpg">
+                        <div class="music-play-btn"><i id="1" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Bajirao Mastani</div>
+                        <div class="img-description">Sanjay Leela Bhansali, Shreya Ghoshal,Ganesh ,Farhan..</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://topbestlyrics.com/wp-content/uploads/2020/08/har-ghadi-badal-rahi-hai-lyrics-1024x576.jpg">
+                        <div class="music-play-btn"><i id="2" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Kal Ho Na Ho</div>
+                        <div class="img-description">The song is sung by Sonu Nigam, composed by Shankar–Ehsaan–Loy, and written by Javed Akhtar.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://m.media-amazon.com/images/M/MV5BYzZjNDBiZGQtYjBjMS00N2Q3LWFkNmMtOTMzYzc1NjEzY2IxXkEyXkFqcGc@._V1_.jpg">
+                        <div class="music-play-btn"><i id="3" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Kedarnath</div>
+                        <div class="img-description">Sushant Singh Rajput (as Mansoor) and Sara Ali Khan (as Mukku), directed by Abhishek Kapoor.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/sHSdJzXe8Jg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBVrOmnsLXo-3slvceSNV8Q8XFqCA">
+                        <div class="music-play-btn"><i id="4" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Ve Kamleya</div>
+                        <div class="img-description">The soulful track is sung by renowned singers Arijit Singh and Shreya Ghoshal, along with Shadab Faridi and Altamash Faridi</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvPy-qr8FjxU0nwvrYIZYzZTZVYTyUoqsXQ&s">
+                        <div class="music-play-btn"><i id="5" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Kesari</div>
+                        <div class="img-description">he primary singer of the popular song "Teri Mitti" from the 2019 movie Kesari is B Praak. </div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://m.media-amazon.com/images/M/MV5BYzUxMTUzMTEtY2Q4OC00Y2ZjLWIzODQtMGNhMmU3YTYyYTcwXkEyXkFqcGc@._V1_.jpg">
+                        <div class="music-play-btn"><i id="6" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Channa Mereya</div>
+                        <div class="img-description">It was composed by Pritam and written by Amitabh Bhattacharya</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://m.media-amazon.com/images/M/MV5BOTk1MDQxZTQtMTI0OC00ZTc5LTgxNjgtNzhmY2M4ZWY0OTgyXkEyXkFqcGc@._V1_.jpg">
+                        <div class="music-play-btn"><i id="7" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Bhool Bhulaiyaa</div>
+                        <div class="img-description"> Features a mix of returning artists and new collaborators.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/7N74i_rAfFE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAFofqLPtFEYbEuhB1gPgw0bylnVw">
+                        <div class="music-play-btn"><i id="8" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">I Hate Luv Storys </div>
+                        <div class="img-description"> From the 2010 Bollywood movie I Hate Luv Storys was sung by Shreya Ghoshal and Sona Mohapatra.</div>
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="music-section">
+                <h2>Popular Albums</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/2ibPLYwVM38/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCz3OVHV9muU4frEaII0T8Y-hcelA">
+                        <div class="music-play-btn"><i id="9" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Singham</div>
+                        <div class="img-description">he song Saathiyaa sung by Shreya Ghoshal (along with Ajay Gogavale) is from the 2011 Bollywood movie Singham</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/aYaWP-U6yFE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA88NHSgQzSeNQbBrX9jdP3gi4YKw">
+                        <div class="music-play-btn"><i id="10" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Ghar More Pardesiya</div>
+                        <div class="img-description">"Ghar More Pardesiya" is a classical-based Hindi song from the 2019 film Kalank, sung by Shreya Ghoshal </div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKxJRttJQyLQIB7joYcMETkLmkhBEwWAp6NQ&s">
+                        <div class="music-play-btn"><i id="11" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Happy new year</div>
+                        <div class="img-description">The song is famous for its gentle, romantic tone and for showcasing the chemistry between Shah Rukh Khan and Deepika Padukone</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/HzligoTVVHI/sddefault.jpg">
+                        <div class="music-play-btn"><i id="12" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Dunki</div>
+                        <div class="img-description">Directed by Rajkumar Hirani, the song was sung by Arijit Singh, composed by Pritam.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/6mr4cYJ7yew/maxresdefault.jpg">
+                        <div class="music-play-btn"><i id="13" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Brahmāstra</div>
+                        <div class="img-description">The singer of the popular song "Kesariya" from the 2022 movie Brahmāstra: Part One – Shiva is Arijit Singh</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/EatzcaVJRMs/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA7XKZde2ywD8UttAbeEvtEMTwmTA">
+                        <div class="music-play-btn"><i id="14" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Tera Yaar Hoon <Main></Main></div>
+                        <div class="img-description">The film stars Paresh Rawal, Aman Indra Kumar, and Akanksha Sharma in lead roles, focusing on a love story.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/2zUg7UOyRMw/maxresdefault.jpg">
+                        <div class="music-play-btn"><i id="15" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Bhuj</div>
+                        <div class="img-description"> The song is sung by Arijit Singh, composed by Arko, and features scenes with actors Ajay Devgn and Sanjay Dutt</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://i.ytimg.com/vi/Umqb9KENgmk/maxresdefault.jpg">
+                        <div class="music-play-btn"><i id="16" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Aashiqui</div>
+                        <div class="img-description">Song by Arijit Singh, composed/written by Mithoon, and picturized on Aditya Roy Kapur and Shraddha Kapoor.</div>
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="music-section">
+                <h2>Popular radio</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Arijit_Singh_performance_at_Chandigarh_2025.jpg">
+                        <div class="music-play-btn"><i id="17" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Arjit Singh</div>
+                        <div class="img-description">" in 2013. Known for his massive hits and humble lifestyle in Murshidabad, West Bengal, he has won multiple Filmfare Awards.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROkxxv5gH2ZoYvhyD4khINWyn_OM1rk-pptQ&s">
+                        <div class="music-play-btn"><i id="18" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Shreya Ghosahal</div>
+                        <div class="img-description">She frequently performs globally and is acclaimed as one of India's top playback artists.</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Neha_Kakkar_in_January_2020.jpg">
+                        <div class="music-play-btn"><i id="19" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Neha Kakkar</div>
+                        <div class="img-description">She is recognized as a top Bollywood artist, judge on reality shows</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://images.hindustantimes.com/rf/image_size_960x540/HT/p2/2019/12/23/Pictures/international-customs-day_f91a88ca-253c-11ea-ad03-eca33bb5cdbf.jpg">
+                        <div class="music-play-btn"><i id="20" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Kumar Sanu</div>
+                        <div class="img-description">legendary Indian playback singer, often called the "King of Melody."</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://m.media-amazon.com/images/M/MV5BNzVlYmY0MjctMTVkYy00YTdiLThkN2MtMTc2OWU3YTFkZmM3XkEyXkFqcGc@._V1_.jpg">
+                        <div class="music-play-btn"><i id="21" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Aasha Bhosale</div>
+                        <div class="img-description">Iconic Indian playback singer known for her versatile voice and massive contribution to Bollywood</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpT99aqyiPIgRujpwF6yHzdVYoKI1Qin8YRw&s">
+                        <div class="music-play-btn"><i id="22" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Udit Narayan</div>
+                        <div class="img-description">legendary Nepalese-Indian playback singer, dominant in Bollywood</div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://www.filmfare.com/awards/filmfare-awards-marathi-2020/images/nominations/adarsh_shinde.jpg?v=0.02">
+                        <div class="music-play-btn"><i id="23" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Aadarsh Shinde</div>
+                        <div class="img-description">Energetic vocals and extensive work in films like Duniyadari </div>
+                    </div>
+
+                    <div class="music-card">
+                        <img src="https://artistsimages.b-cdn.net/aarya-ambekar/aarya-ambekar-1.jpg?width=3840&quality=75&format=webp&flop=false">
+                        <div class="music-play-btn"><i id="24" class="playmusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Aarya Ambekar</div>
+                        <div class="img-description">Marathi playback singer and actress who rose to fame as a finalist </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--player-->
+    <div class="player-bar">
+        <div class="now-bar">
+            <img class="Image" src="https://m.media-amazon.com/images/M/MV5BYzZjNDBiZGQtYjBjMS00N2Q3LWFkNmMtOTMzYzc1NjEzY2IxXkEyXkFqcGc@._V1_.jpg">
+            <div>
+                <div class="img-title-info">Kedarnath</div>
+                <div class="img-des-info">Sushant Singh Rajput (as Mansoor) and Sara Ali Khan </div>
+            </div>
+        </div>
+        <div class="music-controller">
+            <div class="player">
+                <div><i id="shuffle" class="player-btns fa-solid fa-shuffle"></i></div>
+                <div><i id="backward" class="player-btns fa-solid fa-backward-step"></i></div>
+                <div><i id="play" class="player-btns fa-solid fa-circle-play"></i></div>
+                <div><i id="forward" class="player-btns fa-solid fa-forward-step"></i></div>
+                <div><i id="repeat" class="player-btns fa-solid fa-repeat"></i></div>
+
+            </div>
+
+            <div>
+               <input type="range" id="progressBar" value="0">
+            </div>
+        </div>
+        <div></div>
+    </div>
+    
+
+<script src="script.js"></script>
+</body>
+</html>
+
